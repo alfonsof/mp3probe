@@ -10,12 +10,8 @@
 
 ## Requirements
 
-* You must have the following installed:
-  * Python 3
-  * ffprobe application (part of FFmpeg)
-
-* The code was written for:
-  * Python 3
+- Python 3.x
+- `ffprobe` (from FFmpeg) installed and available in `PATH`
 
 ## Use a Virtual Environment
 
