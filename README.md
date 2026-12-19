@@ -1,16 +1,12 @@
 # mp3Probe utility in Python
 
-This repo contains the `mp3probe` utility in Python code.
+**mp3probe** is a Python CLI tool powered by `ffprobe` to inspect audio properties, metadata tags, embedded lyrics, and cover art from **MP3**, **AAC**, and **FLAC** files.
 
-This utility extracts information from an MP3 file, including:
-
-* MPEG audio
-* ID3 v1 tag
-* ID3 v2 tag
-* Embedded Lyrics
-* Embedded Album Art
-
-It can also read information from AAC and FLAC files.
+### Extracted Information
+- Audio stream and container properties (e.g., MPEG audio details)
+- ID3v1 and ID3v2 tags
+- Embedded lyrics
+- Embedded album art
 
 ## Requirements
 
