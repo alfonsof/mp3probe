@@ -10,8 +10,8 @@
 
 ## Requirements
 
-- Python 3.x
-- `ffprobe` (from FFmpeg) installed and available in `PATH`
+- **Python**: 3.x
+- **Dependencies**: `ffprobe` (from FFmpeg) installed and available in `PATH`.
 
 ## Use a Virtual Environment
 
